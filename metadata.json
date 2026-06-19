@@ -1,0 +1,6 @@
+{
+  "name": "OrchardSteward",
+  "description": "Precision agricultural management applet featuring interactive vitals tracking, dynamic threshold warnings, real-time sensor network telemetry, and harvest optimization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
